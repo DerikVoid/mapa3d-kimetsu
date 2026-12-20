@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Mapa 3D · Kimetsu</title>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><circle cx='8' cy='8' r='7' fill='%238b1e24'/></svg>" />
+  </head>
+  <body>
+    <header class="topbar">
+      <h1>Mapa 3D · Kimetsu</h1>
+      <select id="map-select" aria-label="Escolher mapa"></select>
+    </header>
+    <main class="stage">
+      <canvas id="scene" aria-label="Cena 3D do mapa"></canvas>
+      <div id="error" class="error" hidden></div>
+      <aside id="hud" class="hud" aria-label="Painel do mapa"></aside>
+    </main>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

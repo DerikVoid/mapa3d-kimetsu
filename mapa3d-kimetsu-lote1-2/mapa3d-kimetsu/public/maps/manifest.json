@@ -1,0 +1,74 @@
+[
+  {
+    "id": "dojo-campo-de-treinamento-extra",
+    "file": "dojo-campo-de-treinamento-extra.json",
+    "title": "Dojo - Campo de Treinamento (Extra)",
+    "source": "Dojo_-_Campo_de_Treinamento__Extra_.json"
+  },
+  {
+    "id": "episodio-11-exterior-da-mansao-tsuzumi",
+    "file": "episodio-11-exterior-da-mansao-tsuzumi.json",
+    "title": "Episódio 11 - Exterior da Mansão Tsuzumi",
+    "source": "Episódio_11_-_Exterior_da_Mansão_Tsuzumi.json"
+  },
+  {
+    "id": "episodio-12-interior-mansao-tsuzumi-2",
+    "file": "episodio-12-interior-mansao-tsuzumi-2.json",
+    "title": "Episódio 12 - Interior Mansão Tsuzumi | 2",
+    "source": "Episódio_12_-_Interior_Mansão_Tsuzumi_-_2.json"
+  },
+  {
+    "id": "episodio-14-casa-da-familia-das-glicinias",
+    "file": "episodio-14-casa-da-familia-das-glicinias.json",
+    "title": "Episódio 14 - Casa da Família das Glicínias",
+    "source": "Episódio_14_-_Casa_da_Família_das_Glicínias.json"
+  },
+  {
+    "id": "episodio-15-16-monte-natagumo-i",
+    "file": "episodio-15-16-monte-natagumo-i.json",
+    "title": "Episódio 15/16 - Monte Natagumo I",
+    "source": "Episódio_15-16_-_Monte_Natagumo_I.json"
+  },
+  {
+    "id": "episodio-16-17-monte-natagumo-ii",
+    "file": "episodio-16-17-monte-natagumo-ii.json",
+    "title": "Episódio 16/17 - Monte Natagumo II",
+    "source": "Episódio_16-17_-_Monte_Natagumo_II.json"
+  },
+  {
+    "id": "episodio-18-19-monte-natagumo-iii",
+    "file": "episodio-18-19-monte-natagumo-iii.json",
+    "title": "Episódio 18/19 - Monte Natagumo III",
+    "source": "Episódio_18-19_-_Monte_Natagumo_III.json"
+  },
+  {
+    "id": "episodio-20-21-monte-natagumo-iv",
+    "file": "episodio-20-21-monte-natagumo-iv.json",
+    "title": "Episódio 20/21 - Monte Natagumo IV",
+    "source": "Episódio_20-21_-_Monte_Natagumo_IV.json"
+  },
+  {
+    "id": "episodio-4-5-selecao-final-monte-fujikasane",
+    "file": "episodio-4-5-selecao-final-monte-fujikasane.json",
+    "title": "Episódio 4/5 - Seleção Final | Monte Fujikasane",
+    "source": "Episódio_4-5_-_Seleção_Final_-_Monte_Fujikasane.json"
+  },
+  {
+    "id": "episodio-6-a-vila-das-desaparicoes-demonio-do-pantano",
+    "file": "episodio-6-a-vila-das-desaparicoes-demonio-do-pantano.json",
+    "title": "Episódio 6 - A Vila das Desaparições - Demônio do Pântano",
+    "source": "Episódio_6_-_A_Vila_das_Desaparições_-_Demônio_do_Pântano.json"
+  },
+  {
+    "id": "episodio-7-asakusa-encontro-nas-sombras",
+    "file": "episodio-7-asakusa-encontro-nas-sombras.json",
+    "title": "Episódio 7 - Asakusa: Encontro nas Sombras",
+    "source": "Episódio_7_-_Asakusa-_Encontro_nas_Sombras.json"
+  },
+  {
+    "id": "episodio-8-mansao-oculta-de-tamayo",
+    "file": "episodio-8-mansao-oculta-de-tamayo.json",
+    "title": "Episódio 8 - Mansão Oculta de Tamayo",
+    "source": "Episódio_8_-_Mansão_Oculta_de_Tamayo.json"
+  }
+]

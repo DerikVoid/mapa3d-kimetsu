@@ -1,0 +1,23 @@
+{
+  "name": "mapa3d-kimetsu",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Sistema de mapas 3D estilo Demon Slayer (Taisho) — projeto Vite separado, sem regras de RPG",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "three": "0.160.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.17.6",
+    "@types/three": "0.160.0",
+    "typescript": "5.6.3",
+    "vite": "5.4.11",
+    "vitest": "2.1.8"
+  }
+}
